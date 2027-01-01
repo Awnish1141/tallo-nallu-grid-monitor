@@ -9,9 +9,15 @@ It helps answer two questions that the meters alone cannot:
 
 ## Voltage map
 
-![Map of the Tallo Nallu network with each bus coloured by voltage](images/voltage_map.png)
+![Map of the Tallo Nallu network with each bus coloured by voltage](Screenshot%202024-09-05%20110606.png)
 
 Each dot is a bus in the network, coloured by its simulated voltage. Green is normal, yellow and red are low, and blue and maroon are high. Clicking a dot shows the bus name and its voltage.
+
+## Measured voltage
+
+![Line chart of the three phase voltages at the main meter](images/voltage_map.png)
+
+Voltage of each phase at the main meter (SM).
 
 ## How it works
 
