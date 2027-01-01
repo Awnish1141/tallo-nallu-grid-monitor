@@ -7,6 +7,12 @@ It helps answer two questions that the meters alone cannot:
 - What is the voltage at the places that have no meter?
 - How closely does the simulated network match the measured one?
 
+## Voltage map
+
+![Map of the Tallo Nallu network with each bus coloured by voltage](images/voltage_map.png)
+
+Each dot is a bus in the network, coloured by its simulated voltage. Green is normal, yellow and red are low, and blue and maroon are high. Clicking a dot shows the bus name and its voltage.
+
 ## How it works
 
 ```mermaid
