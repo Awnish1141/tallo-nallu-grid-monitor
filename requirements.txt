@@ -1,0 +1,7 @@
+folium
+matplotlib
+openpyxl
+pandas
+py-dss-interface==1.0.2
+python-dotenv
+requests
